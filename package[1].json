@@ -1,0 +1,3 @@
+{"name":"breachline","private":true,
+"scripts":{"build":"esbuild src/client.ts --bundle --minify --outfile=dist/client.js && esbuild src/server.ts --bundle --platform=node --packages=external --outfile=dist/server.js && node -e \"require('fs').copyFileSync('index.html','dist/index.html')\"","start":"node dist/server.js"},
+"dependencies":{"three":"0.160.0","ws":"8.18.0"},"devDependencies":{"esbuild":"0.24.0"}}
